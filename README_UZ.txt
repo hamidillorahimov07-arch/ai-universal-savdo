@@ -1,27 +1,16 @@
-AI UNIVERSAL SAVDO — MOBIL MVP
+AI UNIVERSAL SAVDO — 2-bosqich
 
-Ishlaydigan imkoniyatlar:
-- Mahsulot qo‘shish, tahrirlash, o‘chirish va qidirish
-- Kosmetika, atir, bijuteriya, zakolka, ayollar ichki kiyimi va boshqa kategoriyalar
-- Brend, variant (rang/o‘lcham), kod, tannarx, sotuv narxi va qoldiq
-- Savat, sotuvni yakunlash va qoldiqni avtomatik kamaytirish
-- Kunlik va umumiy tushum/foyda hisoboti
-- CSV hisobot va JSON zaxira nusxasi
-- PWA/offline kesh, bosh ekranga o‘rnatish imkoniyati
+Yangiliklar:
+- Mahsulotga 1–5 ta rasm qo‘shish va ko‘rish.
+- Rasmlar telefon brauzeridagi mahalliy ma’lumotlar ichida saqlanadi.
+- AI Foto & Video Studio bo‘limi qo‘shildi.
+- 5 xil reklama foto dizayni va avtomatik video uchun interfeys tayyorlandi.
+- Eski savdo, ombor, hisobot va zaxira nusxa funksiyalari saqlangan.
 
-Telefon orqali ishga tushirish:
-1. ZIPni oching.
-2. Fayllarni HTTPS qo‘llaydigan statik hostingga joylashtiring (masalan, GitHub Pages yoki boshqa hosting).
-3. Android Chrome orqali sayt manzilini oching.
-4. Chrome menyusidan “Bosh ekranga qo‘shish” / “Install app” ni tanlang.
+MUHIM:
+AI rasm/video generatsiyasi bu versiyada hali ulanmagan. Buning uchun tashqi AI provayder va maxfiy kalitlarni saqlaydigan server kerak. Maxfiy API kalitni GitHub Pages yoki app.js ichiga yozmang.
 
-Muhim:
-- Bu birinchi mobil MVP, native APK emas.
-- Mahsulot va sotuv ma’lumotlari hozircha faqat shu telefon brauzerining localStorage xotirasida saqlanadi.
-- Brauzer ma’lumotlarini o‘chirishdan oldin yuqoridagi ⬇ tugmasi bilan JSON zaxira oling.
-- Bulutli server, boshqa telefon bilan sinxronlash, foydalanuvchi loginlari yo‘q.
-- Telegram, Instagram, Uzum Market va AI avtomatik savdo hali ulanmagan.
-- Foyda = sotuv narxi - kiritilgan tannarx; boshqa xarajatlar hisobga olinmagan.
-- Do‘konda ishlatishdan oldin test ma’lumotlari bilan sinab ko‘ring.
+O‘rnatish:
+ZIP ichidagi AI_UNIVERSAL_SAVDO papkasidagi barcha fayllarni GitHub repozitoriyingizdagi asosiy papkaga yuklang va eski fayllarni almashtiring. GitHub Pages yangilanishini kuting.
 
-Keyingi bosqich: server/bulut baza, login, xarid-kirim, xarajatlar, qaytarish, chek, Telegram/Instagram/marketplace integratsiyasi va AI savdo yordamchisi.
+Eslatma: mahsulot rasmlari localStorage ichida saqlanadi; juda ko‘p/yirik rasmlar brauzer xotirasini to‘ldirishi mumkin. Rasmlarni kichraytirish avtomatik bajariladi. Zaxira nusxa oling.
